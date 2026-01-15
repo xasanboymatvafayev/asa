@@ -1,0 +1,7 @@
+{
+  "name": "ROMS Pro - Restaurant Management System",
+  "description": "A comprehensive restaurant management system featuring Admin, Waiter, Kitchen, and Cashier roles with real-time notifications and reporting.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
